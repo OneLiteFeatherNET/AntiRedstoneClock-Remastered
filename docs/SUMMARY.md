@@ -8,6 +8,7 @@
 
 ## How-to guides
 
+* [Find and stop redstone lag on your server](how-to/find-and-stop-redstone-lag.md)
 * [Send alerts to Discord](how-to/send-alerts-to-discord.md)
 * [Notify staff in game](how-to/notify-staff-in-game.md)
 * [Exclude a world from detection](how-to/exclude-a-world-from-detection.md)
