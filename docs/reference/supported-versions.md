@@ -1,3 +1,7 @@
+---
+description: "Minecraft versions, Paper and Folia support and Java requirements for AntiRedstoneClock-Remastered, the redstone clock detection plugin."
+---
+
 # Supported versions
 
 The Minecraft versions the project builds and tests against, and exactly the list published to

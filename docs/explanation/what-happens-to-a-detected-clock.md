@@ -1,3 +1,7 @@
+---
+description: "What AntiRedstoneClock-Remastered does once it detects a redstone clock: notifications, warning signs, and automatic breaking with item drops."
+---
+
 # What happens to a clock once it is found?
 
 Detection and reaction are two separate things, and the reaction is where most surprises on a

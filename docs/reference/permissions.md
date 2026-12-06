@@ -1,3 +1,7 @@
+---
+description: "Reference for the permissions the AntiRedstoneClock-Remastered Paper plugin declares, their defaults and the child permissions each bundle grants."
+---
+
 # Permissions
 
 The permissions the plugin declares. They come from the `paper { permissions { ... } }` block in

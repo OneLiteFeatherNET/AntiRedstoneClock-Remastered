@@ -1,3 +1,7 @@
+---
+description: "Reference for every /arcm command of the AntiRedstoneClock-Remastered redstone clock plugin, with arguments, permissions and what each one does."
+---
+
 # Commands
 
 Every command the plugin registers. All of them are reachable as `/arcm`.

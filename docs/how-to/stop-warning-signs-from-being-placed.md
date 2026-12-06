@@ -1,3 +1,7 @@
+---
+description: "Stop AntiRedstoneClock-Remastered from replacing a detected redstone clock with a warning sign by editing the notification list in config.yml."
+---
+
 # Stop warning signs from being placed
 
 Out of the box the plugin replaces the block of a detected clock with a sign carrying a

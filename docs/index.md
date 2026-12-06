@@ -1,3 +1,7 @@
+---
+description: "Documentation for AntiRedstoneClock-Remastered, the Paper and Folia plugin that finds redstone clocks and lag machines and removes them."
+---
+
 # AntiRedstoneClock-Remastered documentation
 
 **New here?** [Detect your first redstone clock](tutorial/detect-your-first-clock.md) takes you

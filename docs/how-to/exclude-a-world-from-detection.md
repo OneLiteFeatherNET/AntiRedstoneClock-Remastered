@@ -1,3 +1,7 @@
+---
+description: "Stop redstone clock detection in one world, such as a creative or build server world, with a single command that needs no restart."
+---
+
 # Exclude a world from detection
 
 Stop the plugin from touching redstone in a world — a creative world, a build server, a

@@ -1,3 +1,7 @@
+---
+description: "What AntiRedstoneClock-Remastered is for and what it is not: it removes redstone clock lag but is not a general server performance tool."
+---
+
 # What this plugin is for, and what it is not
 
 The plugin detects redstone clocks, tells staff or the console about them, and can disable or

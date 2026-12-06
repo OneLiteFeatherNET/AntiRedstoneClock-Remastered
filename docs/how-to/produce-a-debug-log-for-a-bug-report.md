@@ -1,3 +1,7 @@
+---
+description: "Collect the debug log a maintainer needs for an AntiRedstoneClock-Remastered bug report, from switching logging on to attaching the file."
+---
+
 # Produce a debug log for a bug report
 
 Collect the detailed log a maintainer needs when the plugin does not behave as expected.

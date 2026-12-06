@@ -1,3 +1,7 @@
+---
+description: "Adjust how many triggers and how much time decide a redstone clock, so a fast farm can be left alone or a slow clock still caught."
+---
+
 # Tune how quickly a clock is detected
 
 Raise the threshold so that a fast farm is left alone, or lower it so that a slow clock is
