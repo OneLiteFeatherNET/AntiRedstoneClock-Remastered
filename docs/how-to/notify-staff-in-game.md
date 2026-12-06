@@ -1,3 +1,7 @@
+---
+description: "Send staff a clickable in-game chat alert with coordinates whenever a redstone clock is detected, using a permission and operator rights."
+---
+
 # Notify staff in game
 
 Send a clickable chat message to your staff whenever a clock is detected.

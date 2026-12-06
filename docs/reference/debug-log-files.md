@@ -1,3 +1,7 @@
+---
+description: "Where AntiRedstoneClock-Remastered writes its debug log, how the files rotate and how many are kept on a Paper or Folia server."
+---
+
 # Debug log files
 
 Where the debug output goes and how long it is kept. Switching it on is described in

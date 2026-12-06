@@ -1,3 +1,7 @@
+---
+description: "Install AntiRedstoneClock-Remastered on a Paper server, build a redstone clock and watch the plugin detect and break it in about 10 minutes."
+---
+
 # Detect your first redstone clock
 
 By the end of this you will have watched AntiRedstoneClock-Remastered find a running

@@ -1,3 +1,7 @@
+---
+description: "How the plugin counts redstone trigger events to tell a redstone clock from a player farm, and why detection can be tuned per server."
+---
+
 # How does the plugin decide that something is a clock?
 
 There is no such thing as a "redstone clock block". A clock is a pattern in time: a component

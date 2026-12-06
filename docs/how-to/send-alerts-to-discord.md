@@ -1,3 +1,7 @@
+---
+description: "Post a Discord message whenever AntiRedstoneClock-Remastered detects a redstone clock, using a webhook URL set in the config file."
+---
+
 # Send alerts to Discord
 
 Post a message into a Discord channel every time a redstone clock is detected.

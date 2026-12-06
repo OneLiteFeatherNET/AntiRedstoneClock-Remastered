@@ -1,3 +1,7 @@
+---
+description: "Static and dynamic tracking modes in AntiRedstoneClock-Remastered, and how each one counts a redstone clock that moves, such as a flying machine."
+---
+
 # Why are there two tracking modes?
 
 `check.mode` accepts `static` and `dynamic`. Both count triggers the same way; they differ in

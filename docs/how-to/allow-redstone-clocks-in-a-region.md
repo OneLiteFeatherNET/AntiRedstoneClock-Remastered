@@ -1,3 +1,7 @@
+---
+description: "Allow redstone clocks inside one WorldGuard region or PlotSquared plot while the rest of your server is still checked for clocks."
+---
+
 # Allow redstone clocks in a region
 
 Carve out a single area — a farm, a shop district, one plot — where clocks are permitted

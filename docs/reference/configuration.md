@@ -1,3 +1,7 @@
+---
+description: "Reference for every key in the AntiRedstoneClock-Remastered config.yml, with types, defaults, allowed values and how each change takes effect."
+---
+
 # Configuration
 
 Every key of `plugins/AntiRedstoneClock-Remastered/config.yml`, in the order the file uses.

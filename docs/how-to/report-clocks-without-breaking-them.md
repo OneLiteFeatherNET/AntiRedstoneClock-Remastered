@@ -1,3 +1,7 @@
+---
+description: "Get alerts about redstone clocks while the blocks keep running, by turning off automatic breaking in AntiRedstoneClock-Remastered."
+---
+
 # Report clocks without breaking them
 
 Let the plugin tell you about clocks and leave the blocks alone — the usual choice on a

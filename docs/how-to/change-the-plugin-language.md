@@ -1,3 +1,7 @@
+---
+description: "Show AntiRedstoneClock-Remastered messages and command descriptions in your players' languages by adding translation tags to config.yml."
+---
+
 # Change the plugin language
 
 Make the plugin speak your players' language instead of English.

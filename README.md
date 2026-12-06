@@ -7,9 +7,10 @@
 [![Modrinth](https://img.shields.io/modrinth/dt/AntiRedstoneClock-Remastered?style=flat-square)](https://modrinth.com/plugin/AntiRedstoneClock-Remastered)
 ![Dependency Track](https://dependency-track.onelitefeather.dev/api/v1/badge/vulns/project/682857a9-0cd2-4ffd-a2b3-098eeba5ab74?style=flat-square)
 
-A Paper plugin that detects running redstone clocks, tells your staff or the console where they
-are, and optionally disables or destroys them — so your server spends its time on something
-else. It works with PlotSquared and WorldGuard when they are installed, and supports Folia.
+A Paper and Folia plugin that finds redstone clocks and lag machines, tells your staff, the console
+or a Discord channel where they are, and can disable or remove them, so redstone lag stops eating
+your server's tick time. It respects PlotSquared plots and WorldGuard regions when they are
+installed.
 
 ## Documentation
 
