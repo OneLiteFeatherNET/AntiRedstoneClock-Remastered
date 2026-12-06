@@ -7,9 +7,9 @@ description: "Confirm that redstone is behind your server lag with spark, then f
 Confirm that redstone is the cause of the lag, find the clocks behind it, and decide what
 happens to each one.
 
-**Before you start:** you need operator rights on the server, and the
-[spark](https://spark.lucko.me/) profiler installed. spark is a separate plugin; this plugin
-does not profile anything.
+**Before you start:** you need operator rights on the server and the
+[spark](https://spark.lucko.me/) profiler. Paper 1.21 and newer ship spark built in; on older
+versions install it as a plugin. This plugin does not profile anything.
 
 1. Confirm that the lag is redstone. While the lag is happening, start a profile:
 
