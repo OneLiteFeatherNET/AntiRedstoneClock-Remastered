@@ -19,7 +19,7 @@ dependencyResolutionManagement {
             version("modrinth", "2.+")
             version("hangar", "0.1.4")
             version("paper.yml", "0.9.0")
-            version("paper.run", "3.1.0")
+            version("paper.run", "3.2.0")
             version("shadowJar", "9.6.1")
             version("cyclonedx", "3.6.1")
 
